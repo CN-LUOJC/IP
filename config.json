@@ -1,0 +1,10 @@
+{
+  "db_path": "id_location.db",
+  "port": 5003,
+  "max_db_connections": 20,
+  "max_workers": 15,
+  "enable_memory_cache": true,
+  "memory_cache_size": 5000,
+  "api_timeout": 5,
+  "log_level": "INFO"
+}
